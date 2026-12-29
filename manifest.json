@@ -1,0 +1,15 @@
+{
+  "version": "7.5.4",
+  "version_full": "7.5.4.0",
+  "exe": {
+    "size": 279405568,
+    "sha256": "169a0b0c1c04184f5aef7bded1e32c21424d6ab98c93f00d30d54b0c2a40cc10",
+    "mirrors": [
+      {
+        "id": 1,
+        "label": "源 1",
+        "url": "https://github.com/scottorg/tg-patch/releases/download/v7.5.4/Telegram.exe"
+      }
+    ]
+  }
+}
